@@ -1,9 +1,4 @@
 # DeepAware AI (YC S25): Aaryan Munshi - Operations Intern Take-Home
-# DeepAware AI (YC S25) — Operations Intern Take-Home
-
-**Aaryan Munshi**
-
-Take-home project for the Operations & Supply Chain Intern role at DeepAware AI — vendor sourcing, inventory system design, fulfillment SOP, unit economics, and crisis prioritization.
 
 ---
 
